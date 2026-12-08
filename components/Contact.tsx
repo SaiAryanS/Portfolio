@@ -5,7 +5,7 @@ import { FadeIn } from './FadeIn'
 import { portfolio } from '@/content/portfolioData'
 
 export function Contact() {
-  const [status, setStatus] = useState<'idle' | 'sending' | 'sent'>('idle')
+  const [status, setStatus] = useState<'idle' | 'opened'>('idle')
   const [form, setForm] = useState({ name: '', email: '', message: '' })
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
@@ -16,8 +16,8 @@ export function Contact() {
     e.preventDefault()
     const subject = encodeURIComponent(`Portfolio contact from ${form.name}`)
     const body = encodeURIComponent(`Name: ${form.name}\nEmail: ${form.email}\n\n${form.message}`)
-    window.open(`mailto:${portfolio.email}?subject=${subject}&body=${body}`, '_blank')
-    setStatus('sent')
+    window.location.href = `mailto:${portfolio.email}?subject=${subject}&body=${body}`
+    setStatus('opened')
     setTimeout(() => {
       setStatus('idle')
       setForm({ name: '', email: '', message: '' })
@@ -124,8 +124,7 @@ export function Contact() {
                 className="w-full py-3 rounded-xl bg-[var(--accent)] text-white text-sm font-medium hover:bg-[var(--accent-hover)] transition-colors disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 {status === 'idle' && 'Send Message'}
-                {status === 'sending' && 'Sending…'}
-                {status === 'sent' && 'Message Sent ✓'}
+                {status === 'opened' && 'Email App Opened'}
               </button>
             </form>
           </FadeIn>
