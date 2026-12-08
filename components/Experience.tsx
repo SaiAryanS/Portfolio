@@ -17,7 +17,6 @@ export function Experience() {
                 <div className="flex flex-col sm:flex-row sm:justify-between gap-2">
                   <div>
                     <h3 className="font-semibold text-lg text-[var(--text)]">{job.company}</h3>
-                    <p className="text-[var(--accent)] text-sm mt-1">{job.role}</p>
                   </div>
                   <p className="text-sm text-[var(--text-muted)]">{job.period}</p>
                 </div>
