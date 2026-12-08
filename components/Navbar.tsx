@@ -56,6 +56,12 @@ export function Navbar() {
           <ThemeToggle />
 
           <a
+            href="/resume"
+            className="hidden sm:inline-flex items-center gap-2 rounded-full border border-[var(--border)] px-4 py-1.5 text-xs font-medium text-[var(--text)] hover:border-[var(--text-muted)] transition-colors"
+          >
+            Resume
+          </a>
+          <a
             href="mailto:aryanskoheda@gmail.com"
             className="hidden sm:inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-4 py-1.5 text-xs font-medium text-white hover:bg-[var(--accent-hover)] transition-colors"
           >
