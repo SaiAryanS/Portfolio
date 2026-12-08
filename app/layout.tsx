@@ -9,14 +9,14 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'Sai Aryan Soma — Full-Stack & AI Engineer',
+  title: 'Sai Aryan Soma — AI/ML & Backend Software Engineer',
   description:
-    'Portfolio of Sai Aryan Soma — Full-Stack & AI Engineer. Building intelligent systems that ship.',
-  keywords: ['Full-Stack Engineer', 'AI Engineer', 'Software Developer', 'React', 'Next.js', 'Python', 'Machine Learning'],
+    'Portfolio of Sai Aryan Soma — AI/ML & Backend Software Engineer. Building financial analytics platforms, AI tools, and full-stack software.',
+  keywords: ['Software Engineer', 'AI/ML Engineer', 'Backend Developer', 'FastAPI', 'React', 'Python', 'Machine Learning', 'Generative AI'],
   authors: [{ name: 'Sai Aryan Soma' }],
   openGraph: {
-    title: 'Sai Aryan Soma — Full-Stack & AI Engineer',
-    description: 'Building intelligent systems that ship.',
+    title: 'Sai Aryan Soma — AI/ML & Backend Software Engineer',
+    description: 'Building financial analytics platforms, AI tools, and full-stack software.',
     type: 'website',
   },
   robots: {

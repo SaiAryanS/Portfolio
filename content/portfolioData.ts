@@ -6,106 +6,95 @@
 export const portfolio = {
   // ── Identity ──────────────────────────────────────────────
   name: 'Sai Aryan Soma',
-  title: 'Full-Stack & AI Engineer',
-  headline: 'Building intelligent systems that ship.',
-  about: `I'm a software engineer studying Computer Science at Woxsen University (2026 grad), with hands-on experience
-building full-stack web applications and deploying machine learning models to production and edge hardware.
-I care about performance, clean architecture, and building products that solve real problems — from
-AI-powered tools to DevOps-automated pipelines.`,
+  title: 'Software Engineer | AI/ML & Backend Development',
+  headline: 'Building practical AI systems, backend services, and full-stack products.',
+  about: `I'm a Computer Science graduate from Woxsen University with hands-on experience building financial analytics platforms, machine learning applications, and full-stack software. At BlueScouts Group, I worked on stock analysis features, financial data APIs, forecasting experiments, and reporting workflows. I enjoy turning complex ideas into usable products and exploring the intersection of AI, backend engineering, and reliable deployment.`,
 
   // ── Contact ───────────────────────────────────────────────
   email: 'aryanskoheda@gmail.com',
   phone: '+91 79899 64323',
   github: 'https://github.com/SaiAryanS',
   linkedin: 'https://www.linkedin.com/in/sai-aryan-soma-97a653351/',
-  location: 'India',
+  location: 'Hyderabad, India',
+
+  // ── Professional experience ───────────────────────────────
+  experience: [
+    {
+      company: 'BlueScouts Group',
+      period: 'September – December',
+      points: [
+        'Worked on a full-stack stock analytics platform using FastAPI, React, MongoDB Atlas, and the Financial Modeling Prep API.',
+        'Built financial analysis capabilities spanning technical indicators, fundamentals, valuation, risk, charts, trends, predictions, and market events.',
+        'Developed and tested approaches to next-day stock price forecasting and contributed to individual-stock and overall performance report workflows.',
+      ],
+    },
+  ],
 
   // ── Projects ──────────────────────────────────────────────
   projects: [
     {
+      title: 'AI Portfolio Optimization Platform',
+      description: 'Explored five portfolio optimization strategies including Markowitz, HRP, Risk Parity, minimum variance, and equal weight. Built a FastAPI service with 11 REST endpoints, three ML forecasting approaches, historical stress testing, an LLM co-pilot, and portfolio synchronization.',
+      tech: ['Python', 'FastAPI', 'React', 'SciPy', 'scikit-learn', 'MongoDB', 'Groq'],
+      github: null,
+      live: null,
+      period: '2025',
+      featured: true,
+    },
+    {
       title: 'CareerPilot — AI Resume Analyzer',
-      description:
-        'AI tool analyzing 100+ resumes/day with LLM-powered skill extraction and role-based match scoring. Reduced MongoDB query latency 40% via schema optimization. Auto-generates mock interview questions and structured PDF reports in under 5 seconds.',
-      tech: ['TypeScript', 'Next.js', 'MongoDB', 'AI', 'PDF Generation'],
+      description: 'Created an AI-assisted resume analysis and interview practice tool with skill extraction, role matching, dynamic questions, and PDF feedback. Evaluated more than 100 resumes and optimized MongoDB queries.',
+      tech: ['TypeScript', 'Next.js', 'MongoDB', 'LLM Integration', 'PDF'],
       github: 'https://github.com/SaiAryanS/CareerPilot-AI-Resume-Analyzer',
       live: null,
-      period: 'Aug 2025 – Present',
+      period: 'Aug – Sep 2025',
       featured: true,
     },
     {
-      title: 'AI Travel Planner',
-      description:
-        'Personalized AI itinerary generator with 7-second average response time using optimized Gemini API calls. Scored 95+ Lighthouse performance. Supports 50+ concurrent users with Express.js backend and intelligent API caching.',
-      tech: ['React', 'Express.js', 'Gemini API', 'Tailwind CSS', 'Material UI'],
-      github: 'https://github.com/SaiAryanS/Ai-Travel-Planner-App',
-      live: null,
-      period: 'Feb – Mar 2025',
-      featured: true,
-    },
-    {
-      title: 'Edge ML on STM32 Microcontroller',
-      description:
-        'Compressed a TensorFlow model 96% — from 8MB to 320KB — using quantized TFLite for embedded deployment. Achieved real-time inference in 50ms within 512KB RAM on STM32H7. Fully offline, zero cloud dependency.',
-      tech: ['TensorFlow', 'TFLite', 'Python', 'STM32H7', 'Embedded C'],
-      github: 'https://github.com/SaiAryanS',
+      title: 'TinyML on STM32 Microcontroller',
+      description: 'Quantized a TensorFlow model for STM32H7 deployment, reducing size from 8 MB to 320 KB and enabling offline inference at approximately 50 ms within a 512 KB RAM constraint.',
+      tech: ['TensorFlow', 'TFLite', 'Python', 'STM32H7', 'Embedded ML'],
+      github: null,
       live: null,
       period: 'Feb – May 2025',
       featured: true,
     },
     {
-      title: 'E-Commerce Platform + DevOps Pipeline',
-      description:
-        'Built a Jenkins CI/CD pipeline that cut deployment time from 15 min to 4 min. Containerized the full stack with Docker and implemented commit-SHA image versioning. 80% critical flow E2E coverage via Cypress with a 2-min rollback strategy.',
-      tech: ['TypeScript', 'Next.js', 'Docker', 'Jenkins', 'Cypress', 'AWS'],
+      title: 'E-Commerce DevOps Pipeline',
+      description: 'Automated builds and deployment with Jenkins and Docker, reducing deployment time from 15 to 4 minutes. Added commit-SHA image versioning, Cypress end-to-end coverage, and a rollback workflow.',
+      tech: ['Docker', 'Jenkins', 'Kubernetes', 'Cypress', 'CI/CD'],
       github: 'https://github.com/SaiAryanS/E-Commerce-Website',
       live: null,
       period: 'Sep 2025',
       featured: true,
     },
     {
-      title: 'Greyscale to Color — Deep Learning Colorization',
-      description:
-        'U-Net model with a pretrained ResNet34 encoder that automatically colorizes grayscale images. Achieves 24–28 dB PSNR and 0.80–0.85 SSIM. Supports mixed-precision (FP16) training for 2× speedup and ships with an interactive Gradio web demo for real-time inference.',
-      tech: ['Python', 'PyTorch', 'ResNet34', 'U-Net', 'Gradio', 'CUDA'],
-      github: 'https://github.com/SaiAryanS/Greyscale-to-Color',
+      title: 'AI Travel Planner',
+      description: 'Built a personalized itinerary planner with React, Express, and the Gemini API, supporting trip suggestions and a responsive interface.',
+      tech: ['React', 'Express.js', 'Gemini API', 'Tailwind CSS', 'Material UI'],
+      github: 'https://github.com/SaiAryanS/Ai-Travel-Planner-App',
       live: null,
-      period: 'Nov 2025',
+      period: 'Feb – Mar 2025',
       featured: false,
     },
     {
-      title: 'Chatbot with Local LLM',
-      description:
-        'Privacy-first RAG chatbot running Qwen 2.5 7B locally via LM Studio — zero cloud dependency. Uses Pinecone as the vector database for semantic retrieval, keeping all data on-device with full control over inference.',
-      tech: ['Python', 'LM Studio', 'Qwen 2.5 7B', 'Pinecone', 'RAG'],
-      github: 'https://github.com/SaiAryanS/Chabot-with-LocalLLM',
+      title: 'Greyscale to Color — Deep Learning',
+      description: 'Created an image colorization pipeline using a U-Net with a pretrained ResNet34 encoder and a Gradio interface for testing inference.',
+      tech: ['Python', 'PyTorch', 'ResNet34', 'U-Net', 'Gradio'],
+      github: 'https://github.com/SaiAryanS/Greyscale-to-Color',
       live: null,
-      period: 'Jan 2026',
+      period: 'Nov 2025',
       featured: false,
     },
   ],
 
   // ── Skills ────────────────────────────────────────────────
   skills: [
-    {
-      category: 'Frontend',
-      items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS', 'Material UI'],
-    },
-    {
-      category: 'Backend',
-      items: ['Node.js', 'Express.js', 'Python', 'REST APIs', 'JSON'],
-    },
-    {
-      category: 'AI & Machine Learning',
-      items: ['TensorFlow', 'PyTorch', 'TFLite', 'Gemini API', 'Edge AI', 'STM32 Deployment'],
-    },
-    {
-      category: 'Databases',
-      items: ['MongoDB', 'MySQL'],
-    },
-    {
-      category: 'DevOps & Cloud',
-      items: ['Docker', 'Jenkins', 'Git', 'Minikube', 'AWS', 'Azure', 'CI/CD', 'Cypress', 'Linux / Unix'],
-    },
+    { category: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'SQL', 'HTML', 'CSS'] },
+    { category: 'AI / ML / GenAI', items: ['Machine Learning', 'Deep Learning', 'LLM Integration', 'TensorFlow', 'PyTorch', 'scikit-learn', 'TFLite', 'SciPy'] },
+    { category: 'Web & Backend', items: ['FastAPI', 'React', 'Next.js', 'Node.js', 'Express.js', 'REST APIs', 'JWT'] },
+    { category: 'Databases', items: ['MongoDB', 'MongoDB Atlas', 'MySQL', 'MinIO'] },
+    { category: 'Cloud & DevOps', items: ['Git', 'Docker', 'Jenkins', 'Kubernetes', 'Minikube', 'AWS', 'Azure', 'CI/CD'] },
   ],
 
   // ── Education ─────────────────────────────────────────────
@@ -156,7 +145,7 @@ AI-powered tools to DevOps-automated pipelines.`,
   // ── Achievements ──────────────────────────────────────────
   achievements: [
     'Top 10 — Inter-University Hackathon',
-    'Class Representative — B.Tech CSE (CORE), 2023–2025',
+    'Class Representative — B.Tech CSE (CORE), 2023–2026',
     'Senior Executive — Utopia Esports Club, Woxsen University, 2024',
   ],
 }
