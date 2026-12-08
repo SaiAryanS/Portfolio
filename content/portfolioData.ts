@@ -21,9 +21,7 @@ export const portfolio = {
   experience: [
     {
       company: 'BlueScouts Group',
-      role: 'AI/ML & Backend Developer',
-      period: 'Sep – Dec 2026',
-      location: 'Remote',
+      period: 'September – December',
       points: [
         'Worked on a full-stack stock analytics platform using FastAPI, React, MongoDB Atlas, and the Financial Modeling Prep API.',
         'Built financial analysis capabilities spanning technical indicators, fundamentals, valuation, risk, charts, trends, predictions, and market events.',
