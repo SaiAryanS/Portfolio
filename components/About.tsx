@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import { FadeIn } from './FadeIn'
 import { portfolio } from '@/content/portfolioData'
 
@@ -6,10 +5,10 @@ export function About() {
   return (
     <section id="about" className="py-24 sm:py-32 px-6 border-t border-[var(--border)]">
       <div className="max-w-5xl mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-16">
 
           {/* Left: Bio */}
-          <FadeIn>
+          <FadeIn className="lg:col-span-2">
             <div>
               <p className="text-xs font-medium tracking-widest uppercase text-[var(--accent)] mb-4">
                 About
@@ -41,22 +40,9 @@ export function About() {
             </div>
           </FadeIn>
 
-          {/* Right: Photo + Achievements */}
+          {/* Achievements: no portrait image */}
           <FadeIn delay={0.15}>
             <div className="flex flex-col gap-8">
-
-              {/* Photo */}
-              <div className="relative w-full overflow-hidden rounded-2xl border border-[var(--border)]" style={{ aspectRatio: '4/5' }}>
-                <Image
-                  src="/AryanFormal.jpg"
-                  alt="Sai Aryan Soma"
-                  fill
-                  className="object-cover object-top"
-                  sizes="(max-width: 1024px) 100vw, 50vw"
-                  priority
-                />
-              </div>
-
               {/* Achievements */}
               <div>
                 <h3 className="text-xs font-medium tracking-widest uppercase text-[var(--text-muted)] mb-4">
